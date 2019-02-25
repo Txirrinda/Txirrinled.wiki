@@ -7,7 +7,7 @@ Se trata de un proyecto que consiste en controlar automaticamente la luz trasera
 
 Los LDR se fabrican con un cristal semiconductor fotosensible como el sulfuro de cadmio (CdS). Esta celdas son sensibles a un rango amplio de frecuencias lumínicas, desde la luz infrarroja, pasando por la luz visible, y hasta la ultravioleta.
 
-La variación de valor resistivo de un LDR tiene cierto retardo, qie es diferente si se pasa de oscuro a iluminado o de iluminado a oscuro.
+La variación de valor resistivo de un LDR tiene cierto retardo, que es diferente si se pasa de oscuro a iluminado o de iluminado a oscuro.
 
 Por esta razón un LDR no se puede utilizar algunas aplicaciones, en especial en aquellas en que la señal luminosa varía con rapidez. El tiempo de respuesta típico de un LDR está en el orden de una décima de segundo.
 
