@@ -1,4 +1,3 @@
-Información del proyecto
 # Txirrinled
 ## Información del proyecto
 Se trata de un proyecto que consiste en controlar automaticamente la luz trasera de una bicicleta,dependiendo de la luminosidad ambiente y de la distancia del vehiculo que le precede y no deslumbrar al conductor del vehiculo con la luz. Aparte, indicadores de luz para señalizar el giro a realizar.
